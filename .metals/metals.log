@@ -1,0 +1,100 @@
+2026.01.04 06:12:39 INFO  Started: Metals version 1.6.4 in folders '/Users/jm.prudhomme/repo/spark-playground' for client Visual Studio Code 1.107.1.
+2026.01.04 06:12:40 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.04 06:12:44 INFO  running '/Users/jm.prudhomme/.asdf/shims/sbt -Dbloop.export-jar-classifiers=sources bloopInstall'
+2026.01.04 06:12:45 WARN  no build target for: /Users/jm.prudhomme/repo/spark-playground/project/metals.sbt
+2026.01.04 06:12:45 INFO  no build target found for /Users/jm.prudhomme/repo/spark-playground/project/metals.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2026.01.04 06:12:44 WARN  no build target for: /Users/jm.prudhomme/repo/spark-playground/project/project/metals.sbt
+2026.01.04 06:12:46 INFO  no build target found for /Users/jm.prudhomme/repo/spark-playground/project/project/metals.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2026.01.04 06:12:50 INFO  no build target found for /Users/jm.prudhomme/repo/spark-playground/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2026.01.04 06:12:50 INFO  no build target found for /Users/jm.prudhomme/repo/spark-playground/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2026.01.04 06:12:51 INFO  [info] welcome to sbt 1.11.7 (Amazon.com Inc. Java 17.0.14)
+2026.01.04 06:12:51 INFO  [info] loading settings for project spark-playground-build-build from metals.sbt...
+2026.01.04 06:12:52 INFO  [info] loading project definition from /Users/jm.prudhomme/repo/spark-playground/project/project
+2026.01.04 06:12:52 INFO  [info] loading settings for project spark-playground-build from metals.sbt...
+2026.01.04 06:12:52 INFO  [info] loading project definition from /Users/jm.prudhomme/repo/spark-playground/project
+2026.01.04 06:12:54 INFO  [success] Generated .bloop/spark-playground-build.json
+2026.01.04 06:12:54 INFO  [info] compiling 1 Scala source to /Users/jm.prudhomme/repo/spark-playground/project/target/scala-2.12/sbt-1.0/classes ...
+2026.01.04 06:12:54 INFO  [info] done compiling
+2026.01.04 06:12:55 INFO  [success] Total time: 2 s, completed Jan. 4, 2026, 6:12:55 a.m.
+2026.01.04 06:12:55 INFO  [info] loading settings for project root from build.sbt...
+2026.01.04 06:12:55 INFO  [info] set current project to spark-playground (in build file:/Users/jm.prudhomme/repo/spark-playground/)
+2026.01.04 06:12:55 INFO  [success] Generated .bloop/root-test.json
+2026.01.04 06:12:55 INFO  [success] Generated .bloop/root.json
+2026.01.04 06:12:55 INFO  [success] Total time: 0 s, completed Jan. 4, 2026, 6:12:55 a.m.
+2026.01.04 06:12:55 INFO  time: ran 'sbt bloopInstall' in 10s
+2026.01.04 06:12:55 INFO  Attempting to connect to the build server...
+2026.01.04 06:12:55 INFO  Found a Bloop server running
+2026.01.04 06:13:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/.metals/bsp.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/bsp.trace.json
+2026.01.04 06:13:01 INFO  Attempting to connect to the build server...
+2026.01.04 06:13:01 INFO  Found a Bloop server running
+2026.01.04 06:13:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/project/.metals/bsp.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/bsp.trace.json
+2026.01.04 06:13:01 INFO  time: Connected to build server in 5.33s
+2026.01.04 06:13:01 INFO  Connected to Build server: Bloop v2.0.17
+2026.01.04 06:13:02 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.04 06:13:05 INFO  time: indexed workspace in 3.81s
+2026.01.04 06:13:05 INFO  compiling spark-playground-build (1 scala source)
+2026.01.04 06:13:05 INFO  time: compiled spark-playground-build in 0.49s
+2026.01.04 06:13:47 INFO  running '/Users/jm.prudhomme/.asdf/shims/sbt -Dbloop.export-jar-classifiers=sources bloopInstall'
+2026.01.04 06:13:53 INFO  [info] welcome to sbt 1.11.7 (Amazon.com Inc. Java 17.0.14)
+2026.01.04 06:13:53 INFO  [info] loading settings for project spark-playground-build-build from metals.sbt...
+2026.01.04 06:13:53 INFO  [info] loading project definition from /Users/jm.prudhomme/repo/spark-playground/project/project
+2026.01.04 06:13:53 INFO  [info] loading settings for project spark-playground-build from metals.sbt...
+2026.01.04 06:13:53 INFO  [info] loading project definition from /Users/jm.prudhomme/repo/spark-playground/project
+2026.01.04 06:13:55 INFO  [success] Generated .bloop/spark-playground-build.json
+2026.01.04 06:13:55 INFO  [success] Total time: 1 s, completed Jan. 4, 2026, 6:13:55 a.m.
+2026.01.04 06:13:55 INFO  [info] loading settings for project root from build.sbt...
+2026.01.04 06:13:56 INFO  [info] set current project to spark-playground (in build file:/Users/jm.prudhomme/repo/spark-playground/)
+2026.01.04 06:14:02 INFO  [success] Generated .bloop/root.json
+2026.01.04 06:14:02 INFO  [success] Generated .bloop/root-test.json
+2026.01.04 06:14:02 INFO  [success] Total time: 6 s, completed Jan. 4, 2026, 6:14:02 a.m.
+2026.01.04 06:14:02 INFO  time: ran 'sbt bloopInstall' in 14s
+2026.01.04 06:14:02 INFO  Disconnecting from Bloop session...
+2026.01.04 06:14:02 INFO  Shut down connection with build server.
+2026.01.04 06:14:02 INFO  Shut down connection with build server.
+2026.01.04 06:14:02 INFO  Attempting to connect to the build server...
+2026.01.04 06:14:02 INFO  Found a Bloop server running
+2026.01.04 06:14:07 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/.metals/bsp.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/bsp.trace.json
+2026.01.04 06:14:07 INFO  Attempting to connect to the build server...
+2026.01.04 06:14:07 INFO  Found a Bloop server running
+2026.01.04 06:14:07 INFO  no build target found for /Users/jm.prudhomme/repo/spark-playground/build.sbt. Using presentation compiler with project's scala-library version: 2.13.16
+2026.01.04 06:14:07 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/project/.metals/bsp.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/bsp.trace.json
+2026.01.04 06:14:07 INFO  time: Connected to build server in 5.25s
+2026.01.04 06:14:07 INFO  Connected to Build server: Bloop v2.0.17
+2026.01.04 06:14:11 INFO  compiling root (1 scala source)
+2026.01.04 06:14:11 INFO  time: compiled root in 0.51s
+2026.01.04 06:14:14 INFO  time: indexed workspace in 6.76s
+2026.01.04 06:14:14 INFO  compiling root-test (1 scala source)
+2026.01.04 06:14:14 INFO  compiling root (1 scala source)
+2026.01.04 06:14:14 INFO  time: compiled root-test in 0.37s
+2026.01.04 06:14:14 INFO  time: compiled root in 0.23s
+2026.01.04 06:14:32 INFO  tracing is disabled for protocol dap-server, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/.metals/dap-server.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/dap-server.trace.json
+2026.01.04 06:14:32 INFO  tracing is disabled for protocol dap-client, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jm.prudhomme/repo/spark-playground/.metals/dap-client.trace.json or /Users/jm.prudhomme/Library/Caches/org.scalameta.metals/dap-client.trace.json
+2026.01.04 06:14:32 INFO  Starting debug proxy for [example.Hello]
+2026.01.04 06:14:33 INFO  Loaded expression compiler in 574 milliseconds
+2026.01.04 06:14:35 INFO  Loaded all sources and classes in 2 seconds
+2026.01.04 06:14:35 INFO  Initialized Scala 3 decoder in 1 millisecond
+2026.01.04 06:14:35 INFO  Trying to attach to remote debuggee VM localhost:59861 .
+2026.01.04 06:14:35 INFO  Attaching to debuggee VM succeeded.
+2026.01.04 06:14:43 INFO  Closing debug server tcp://0.0.0.0:59857
+Jan. 04, 2026 6:14:43 A.M. org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer fireStreamClosed
+INFO: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:328)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:263)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:82)
+	at scala.meta.internal.metals.debug.SocketEndpoint.listen(SocketEndpoint.scala:38)
+	at scala.meta.internal.metals.debug.MessageIdAdapter.listen(MessageIdAdapter.scala:47)
+	at scala.meta.internal.metals.debug.ServerAdapter.onReceived(ServerAdapter.scala:18)
+	at scala.meta.internal.metals.debug.DebugProxy.$anonfun$listenToServer$1(DebugProxy.scala:92)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026.01.04 06:14:43 INFO  Canceling debug proxy for [example.Hello]
